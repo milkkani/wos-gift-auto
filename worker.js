@@ -630,8 +630,7 @@ async function registerMember(
   env,
 ) {
 
-  // 新規登録を一時停止
-  return pageMessage(
+ 
 
 
   const form =
